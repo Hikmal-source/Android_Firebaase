@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "486101079963",
+    "firebase_url": "https://hikmalmobile-942ae-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "hikmalmobile-942ae",
+    "storage_bucket": "hikmalmobile-942ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486101079963:android:86c00b7cda171e3a4f333e",
+        "android_client_info": {
+          "package_name": "com.hikmalmobile.todoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6NZOAVwDCcwsbbRJRc3Kfv6Ozn5DvLzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
